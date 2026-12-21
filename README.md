@@ -103,6 +103,7 @@ so `rustc` itself cannot run inside a glibc image (UBI9 ships no musl loader). T
 | --- | --- | --- | --- |
 | `bun13` | Bun 1.3 | 1.3 | Bun bootstraps the Runtime API directly |
 | `bun14` | Bun 1.4 | 1.4 | Bun bootstraps the Runtime API directly |
+| `bun15` | Bun 1.5 | 1.5 | Bun bootstraps the Runtime API directly |
 | `deno29` | Deno 2.9 | 2.9 | Bootstrap runs `deno` with sandbox flags for the Runtime API |
 | `go126` | Go 1.26 | 1.26 | Go toolchain image |
 | `go127` | Go 1.27 | 1.27 | Go toolchain image |
